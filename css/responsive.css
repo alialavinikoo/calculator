@@ -1,0 +1,45 @@
+@media screen and (min-width: 500px) {
+  body {
+    height: 100vh;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 500px;
+    justify-content: center;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    max-width: 500px;
+    padding: 2rem 1.5rem 2rem 1.5rem;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr;
+    gap: 1.75rem;
+}
+}
+
+@media screen and (max-height: 700px) {
+    html {
+    font-size: 15px; 
+    }
+}
+
+@media screen and (max-height: 600px) {
+    html {
+    font-size: 13px; 
+    }
+}
+
+@media screen and (max-height: 530px) {
+    html {
+    font-size: 11px; 
+    }
+}
+
+@media screen and (max-height: 430px) {
+    html {
+    font-size: 9px; 
+    }
+}

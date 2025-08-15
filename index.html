@@ -1,26 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Calculator app</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+    <!-- 1. Reset styles -->
+    <link rel="stylesheet" href="css/reset.css">
+    <!-- 2. Base styles -->
+    <link rel="stylesheet" href="css/base.css">
+    <!-- 3. Layout -->
+    <link rel="stylesheet" href="css/layout.css">
+    <!-- 4. Components -->
+    <link rel="stylesheet" href="css/components.css">
+    <!-- 5. Responsive -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/switch.js" defer></script>
+  <script src="js/Calculator.js" defer></script>
+  <script src="js/CalculatorDOM.js" defer></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+
+
+  <title>Calculator</title>
+
 </head>
-<body>
 
+<body class="theme-1">
+  <div id="main">
+    <div id="header">
+      <h1>calc</h1>
+      <h4>THEME</h4>
+      <div id="toggle-switch">
+        <div class="toggle-switch-numbers">
+          <div class="toggle-switch--number">1</div>
+          <div class="toggle-switch--number">2</div>
+          <div class="toggle-switch--number">3</div>
+        </div>
+        <div class="switch">
+          <div class="click-area">
+            <button data-pos="1" class="theme-button" id="theme1-button"></button>
+            <button data-pos="2" class="theme-button" id="theme2-button"></button>
+            <button data-pos="3" class="theme-button" id="theme3-button"></button>
+          </div>
+          <div class="slider theme1-slide"></div>
+        </div>
+      </div>
+    </div>
+    <div id="number-container">
+      <h2 id="display">0</h2>
+    </div>
+    <div id="keys-container">
+      <button data-value="7" class="key number-key">7</button>
+      <button data-value="8" class="key number-key">8</button>
+      <button data-value="9" class="key number-key">9</button>
+      <button data-action="del" id="del-key" class="key">DEL</button>
+      <button data-value="4" class="key number-key">4</button>
+      <button data-value="5" class="key number-key">5</button>
+      <button data-value="6" class="key number-key">6</button>
+      <button data-action="add" id="plus-key" class="key">+</button>
+      <button data-value="1" class="key number-key">1</button>
+      <button data-value="2" class="key number-key">2</button>
+      <button data-value="3" class="key number-key">3</button>
+      <button data-action="subtract" id="minus-key" class="key">-</button>
+      <button data-action="dot" id="dot-key" class="key">.</button>
+      <button data-value="0" class="key number-key">0</button>
+      <button data-action="divide" id="divide-key" class="key">/</button>
+      <button data-action="multiply" id="mult-key" class="key">x</button>
+      <button data-action="clear" id="reset-key" class="key">RESET</button>
+      <button data-action="equal" id="equal-key" class="key">=</button>
+    </div>
 
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
   </div>
+
 </body>
+
 </html>

@@ -1,0 +1,210 @@
+:root {
+    /* Typography */
+    --font-family: 'League Spartan', sans-serif;
+    --font-weight-bold: 700;
+    --font-weight-500: 500;
+    --font-size-numbers: 1.875rem;
+}
+
+.theme-1 {
+    /* Backgrounds */
+    --bg-main: hsl(222, 26%, 31%);
+    --bg-toggle: hsl(223, 31%, 20%);
+    --bg-screen: hsl(224, 36%, 15%);
+
+    /* Keys */
+    --key-bg-primary: hsl(225, 21%, 49%);
+    --key-bg-primary-hover: hsl(225, 21%, 59%);
+
+    --key-shadow-primary: hsl(224, 28%, 35%);
+    --key-shadow-primary-active: hsl(224, 28%, 25%);
+
+    --key-bg-accent: hsl(6, 63%, 50%);
+    --key-bg-accent-hover: hsl(6, 63%, 60%);
+
+    --key-shadow-accent: hsl(6, 70%, 34%);
+    --key-shadow-accent-active: hsl(6, 70%, 24%);
+
+    --key-bg-light: hsl(0, 0%, 90%);
+    --key-bg-light-hover: hsl(0, 0%, 100%);
+
+    --key-shadow-light: hsl(28, 16%, 65%);
+    --key-shadow-light-active: hsl(28, 16%, 40%);
+
+    /* Text */
+    --text-main: hsl(0, 100%, 100%);
+    --text-keys: hsl(221, 14%, 31%);
+    --text-equal: hsl(0, 100%, 100%);
+    --text-dark: hsl(221, 14%, 31%);
+    --text-light: hsl(0, 100%, 100%);
+}
+
+.theme-2 {
+    /* Backgrounds */
+    --bg-main: hsl(0, 0%, 90%);
+    --bg-toggle: hsl(0, 5%, 81%);
+    --bg-screen: hsl(0, 0%, 93%);
+
+    /* Keys */
+    --key-bg-primary: hsl(185, 42%, 37%);
+    --key-bg-primary-hover: hsl(185, 42%, 67%);
+
+    --key-shadow-primary: hsl(185, 58%, 25%);
+    --key-shadow-primary-active: hsl(185, 58%, 10%);
+
+    --key-bg-accent: hsl(25, 98%, 40%);
+    --key-bg-accent-hover: hsl(25, 98%, 60%);
+
+    --key-shadow-accent: hsl(25, 99%, 27%);
+    --key-shadow-accent-active: hsl(25, 99%, 10%);
+
+    --key-bg-light: hsl(0, 0%, 90%);
+    --key-bg-light-hover: hsl(0, 0%, 100%);
+
+    --key-shadow-light: hsl(35, 11%, 61%);
+    --key-shadow-light-active: hsl(35, 11%, 25%);
+
+    /* Text */
+    --text-main: hsl(60, 10%, 19%);
+    --text-keys: hsl(60, 10%, 19%);
+    --text-dark: hsl(60, 10%, 19%);
+    --text-equal: hsl(0, 100%, 100%);
+    --text-light: hsl(0, 100%, 100%);
+}
+
+.theme-3 {
+    /* Backgrounds */
+    --bg-main: hsl(268, 75%, 9%);
+    --bg-toggle: hsl(268, 71%, 12%);
+    --bg-screen: hsl(268, 71%, 12%);
+
+    /* Keys */
+    --key-bg-primary: hsl(281, 89%, 26%);
+    --key-bg-primary-hover: hsl(281, 89%, 46%);
+
+    --key-shadow-primary: hsl(285, 91%, 52%);
+    --key-shadow-primary-active: hsl(285, 91%, 22%);
+
+    --key-bg-accent: hsl(176, 100%, 44%);
+    --key-bg-accent-hover: hsl(176, 100%, 84%);
+
+    --key-shadow-accent: hsl(177, 92%, 70%);
+    --key-shadow-accent-active: hsl(177, 92%, 20%);
+
+    --key-bg-light: hsl(268, 47%, 21%);
+    --key-bg-light-hover: hsl(268, 47%, 41%);
+
+    --key-shadow-light: hsl(290, 70%, 36%);
+    --key-shadow-light-active: hsl(290, 70%, 16%);
+
+    /* Text */
+    --text-main: hsl(52, 100%, 62%);
+    --text-keys: hsl(52, 100%, 62%);
+    --text-dark: hsl(198, 20%, 13%);
+    --text-equal: hsl(198, 20%, 13%);
+    --text-light: hsl(0, 100%, 100%);
+}
+
+
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-numbers);
+}
+
+#main {
+  color: var(--text-main);
+  background-color: var(--bg-main);
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h4 {
+    font-size: 0.8rem;
+}
+
+h2 {
+    font-size: 3rem;
+}
+
+.toggle-switch--number {
+    font-size: 0.7rem;
+    font-weight: var(--font-weight-500);
+}
+
+#toggle-switch .switch{
+    background-color: var(--bg-toggle);
+}
+
+.switch .slider {
+    background-color: var(--key-bg-accent);
+}
+
+#number-container {
+    background-color: var(--bg-screen);
+}
+
+#keys-container {
+    background-color: var(--bg-toggle);
+}
+
+.key {
+    color: var(--text-keys);
+    background-color: var(--key-bg-light);
+    box-shadow: 0 0.3rem var(--key-shadow-light);
+}
+
+.key:hover {
+    background-color: var(--key-bg-light-hover);
+}
+
+.key:active {
+    box-shadow: 0 0.15rem var(--key-shadow-light-active);
+}
+
+#del-key {
+    font-size: calc(var(--font-size-numbers) - 0.5rem);
+    color: var(--text-light);
+    background-color: var(--key-bg-primary);
+    box-shadow: 0 0.3rem var(--key-shadow-primary);
+}
+
+#del-key:hover {
+    background-color: var(--key-bg-primary-hover);
+}
+
+#del-key:active {
+    box-shadow: 0 0.15rem var(--key-shadow-primary-active);
+}
+
+#reset-key {
+    font-size: calc(var(--font-size-numbers) - 0.5rem);
+    color: var(--text-light);
+    background-color: var(--key-bg-primary);
+    box-shadow: 0 0.3rem var(--key-shadow-primary);
+}
+
+#reset-key:hover {
+    background-color: var(--key-bg-primary-hover);
+}
+
+#reset-key:active {
+    box-shadow: 0 0.15rem var(--key-shadow-primary-active);
+}
+
+#equal-key {
+    color: var(--text-equal);
+    background-color: var(--key-bg-accent);
+    box-shadow: 0 0.3rem var(--key-shadow-accent);
+}
+
+#equal-key:hover {
+    background-color: var(--key-bg-accent-hover);
+}
+
+#equal-key:active {
+    box-shadow: 0 0.15rem var(--key-shadow-accent-active);
+}
