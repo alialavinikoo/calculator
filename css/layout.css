@@ -17,7 +17,7 @@ body {
     gap: 1.75rem;
 }
 
-.theme-1, .theme-2, .theme-3 {
+* {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
